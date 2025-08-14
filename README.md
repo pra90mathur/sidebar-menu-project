@@ -17,6 +17,8 @@ Background image support
 
 Social media icon hover effects
 
+
+
 🛠️ Technologies Used
 
 HTML5
@@ -27,27 +29,15 @@ Font Awesome
 
 Google Fonts (Roboto, Poppins)
 
+
+
+📂 Project Structure
+
 ├── index.html      # Main HTML file
 ├── style.css       # Stylesheet
 └── photo.jpg       # Background image
 
 
-
-🌐 Live Demo
-
-You can try the live version of this project here:
-
-
-📖 How to Use
-
-Clone this repository
-
-git clone https://github.com/pra90mathur/sidebar-menu-project.git
-
-
-Open index.html in your browser
-
-Double-click the file or use Live Server in VS Code.
 
 📜 License
 
