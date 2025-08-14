@@ -1,9 +1,9 @@
-Sidebar Menu Project
+#Sidebar Menu Project
 
 This is a simple and responsive CSS Sidebar Menu project built using HTML and CSS.
 The project features a sliding sidebar navigation menu with smooth animations, a background image, and social media links.
 
-📸 Preview
+#📸 Preview
 
 🚀 Features
 
@@ -19,7 +19,7 @@ Social media icon hover effects
 
 
 
-🛠️ Technologies Used
+#🛠️ Technologies Used
 
 HTML5
 
@@ -31,7 +31,7 @@ Google Fonts (Roboto, Poppins)
 
 
 
-📂 Project Structure
+#📂 Project Structure
 
 ├── index.html      # Main HTML file
 ├── style.css       # Stylesheet
@@ -39,6 +39,6 @@ Google Fonts (Roboto, Poppins)
 
 
 
-📜 License
+#📜 License
 
 This project is licensed under the MIT License – you are free to use, modify, and distribute it.
